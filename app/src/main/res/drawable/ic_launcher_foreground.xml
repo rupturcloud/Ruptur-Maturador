@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Background circle -->
+    <path
+        android:fillColor="#25D366"
+        android:pathData="M54,54m-40,0a40,40 0,1 1,80 0a40,40 0,1 1,-80 0"/>
+    <!-- Robot body/head -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M70,45c0,-3.31 -2.69,-6 -6,-6H44c-3.31,0 -6,2.69 -6,6v15c0,3.31 2.69,6 6,6h20c3.31,0 6,-2.69 6,-6V45z"/>
+    <!-- Left eye -->
+    <path
+        android:fillColor="#25D366"
+        android:pathData="M46,50m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0"/>
+    <!-- Right eye -->
+    <path
+        android:fillColor="#25D366"
+        android:pathData="M62,50m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0"/>
+    <!-- Antenna -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3"
+        android:pathData="M54,28v8"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,26m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0"/>
+    <!-- Smile -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="#25D366"
+        android:strokeWidth="2"
+        android:pathData="M46,58 Q54,64 62,58"/>
+    <!-- Chat bubble -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M75,70l-6,-6v-4h10c2.2,0 4,1.8 4,4v10c0,2.2 -1.8,4 -4,4H69v4l-6,-6h-8c-2.2,0 -4,-1.8 -4,-4v-6h20c2.2,0 4,-1.8 4,-4v-2"/>
+</vector>

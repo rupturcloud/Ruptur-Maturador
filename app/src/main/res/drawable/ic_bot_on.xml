@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Robot head background -->
+    <path
+        android:fillColor="#25D366"
+        android:pathData="M12,2C6.48,2 2,6.48 2,12s4.48,10 10,10 10,-4.48 10,-10S17.52,2 12,2z"/>
+    <!-- Robot face -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M17.5,9.5C17.5,8.12 16.38,7 15,7H9C7.62,7 6.5,8.12 6.5,9.5v3c0,1.38 1.12,2.5 2.5,2.5h6c1.38,0 2.5,-1.12 2.5,-2.5V9.5z"/>
+    <!-- Left eye -->
+    <path
+        android:fillColor="#25D366"
+        android:pathData="M9.5,10.5m-1,0a1,1 0,1 1,2 0a1,1 0,1 1,-2 0"/>
+    <!-- Right eye -->
+    <path
+        android:fillColor="#25D366"
+        android:pathData="M14.5,10.5m-1,0a1,1 0,1 1,2 0a1,1 0,1 1,-2 0"/>
+    <!-- Antenna -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M12,4v2"
+        android:strokeWidth="1.5"
+        android:strokeColor="#FFFFFF"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M12,4m-1,0a1,1 0,1 1,2 0a1,1 0,1 1,-2 0"/>
+    <!-- Smile -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M9.5,12.5 Q12,14 14.5,12.5"
+        android:strokeWidth="1"
+        android:strokeColor="#25D366"/>
+</vector>

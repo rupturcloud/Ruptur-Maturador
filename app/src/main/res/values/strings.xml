@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Astra Maturador</string>
+
+    <!-- Main Screen -->
+    <string name="bot_active">Bot Ativo</string>
+    <string name="bot_inactive">Bot Inativo</string>
+    <string name="responding_automatically">Respondendo automaticamente</string>
+    <string name="tap_to_activate">Toque para ativar</string>
+    <string name="today">Hoje</string>
+    <string name="rules">Regras</string>
+
+    <!-- Menu -->
+    <string name="reply_rules">Regras de Resposta</string>
+    <string name="history">Histórico</string>
+    <string name="settings">Configurações</string>
+    <string name="rules_configured">%d regras configuradas</string>
+    <string name="view_replied_messages">Ver mensagens respondidas</string>
+    <string name="scheduling_filters_more">Agendamento, filtros e mais</string>
+
+    <!-- Rules -->
+    <string name="new_rule">Nova Regra</string>
+    <string name="edit_rule">Editar Regra</string>
+    <string name="trigger_text">Texto de Gatilho</string>
+    <string name="response">Resposta</string>
+    <string name="match_type">Tipo de Correspondência</string>
+    <string name="exact">Exato</string>
+    <string name="contains">Contém</string>
+    <string name="starts_with">Inicia com</string>
+    <string name="all_messages">Todas</string>
+    <string name="rule_enabled">Regra ativa</string>
+    <string name="reply_once">Responder uma vez</string>
+    <string name="delay_seconds">Delay (segundos)</string>
+    <string name="priority">Prioridade</string>
+    <string name="save">Salvar</string>
+    <string name="delete">Excluir</string>
+    <string name="cancel">Cancelar</string>
+
+    <!-- Settings -->
+    <string name="reply_to_groups">Responder grupos</string>
+    <string name="reply_delay">Delay de resposta</string>
+    <string name="anti_spam_cooldown">Intervalo anti-spam</string>
+    <string name="default_reply">Resposta padrão</string>
+    <string name="schedule">Agendamento</string>
+    <string name="enable_schedule">Ativar agendamento</string>
+    <string name="start_time">Horário de início</string>
+    <string name="end_time">Horário de fim</string>
+    <string name="active_days">Dias ativos</string>
+    <string name="blacklist">Lista de bloqueio</string>
+
+    <!-- Notifications -->
+    <string name="notification_channel_name">AutoReply Service</string>
+    <string name="notification_channel_description">Notificações do serviço de resposta automática</string>
+    <string name="notification_title_active">AutoReply Ativo</string>
+    <string name="notification_title_inactive">AutoReply Inativo</string>
+    <string name="notification_text_active">Bot está respondendo automaticamente. Hoje: %d mensagens</string>
+    <string name="notification_text_inactive">Toque para ativar o bot</string>
+
+    <!-- Permission -->
+    <string name="permission_required">Permissão Necessária</string>
+    <string name="permission_message">Para funcionar, o app precisa de acesso às notificações.</string>
+    <string name="configure">Configurar</string>
+
+    <!-- Widget -->
+    <string name="widget_name">AutoReply Toggle</string>
+    <string name="widget_description">Widget para ativar/desativar o bot rapidamente</string>
+
+    <!-- Days of week -->
+    <string name="sunday">Dom</string>
+    <string name="monday">Seg</string>
+    <string name="tuesday">Ter</string>
+    <string name="wednesday">Qua</string>
+    <string name="thursday">Qui</string>
+    <string name="friday">Sex</string>
+    <string name="saturday">Sáb</string>
+</resources>

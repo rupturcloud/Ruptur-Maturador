@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Colors - Astra Maturador -->
+    <color name="primary">#233E4F</color>
+    <color name="primary_light">#3A5A6E</color>
+    <color name="primary_dark">#1A2F3D</color>
+
+    <!-- Secondary Colors -->
+    <color name="secondary">#8AD0F4</color>
+    <color name="secondary_light">#B5E3F9</color>
+    <color name="secondary_dark">#5BBDE8</color>
+
+    <!-- Background -->
+    <color name="background_light">#F5F5F5</color>
+    <color name="background_dark">#121212</color>
+
+    <!-- Surface -->
+    <color name="surface_light">#FFFFFF</color>
+    <color name="surface_dark">#1E1E1E</color>
+
+    <!-- Status Colors -->
+    <color name="status_active">#4CAF50</color>
+    <color name="status_inactive">#9E9E9E</color>
+    <color name="status_error">#F44336</color>
+    <color name="status_warning">#FF9800</color>
+
+    <!-- Widget -->
+    <color name="widget_background">#FFFFFF</color>
+    <color name="widget_background_active">#25D366</color>
+</resources>
